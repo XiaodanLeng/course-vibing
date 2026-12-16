@@ -11,10 +11,10 @@ Instructor: Jonnathan Resendiz, Grand Rapids Community College
 | Day | Slides | Labs | Prompts |
 |---|---|---|---|
 | Day 1 | [Day 1 Slides (PDF)](slides/Day1-Connect-and-Audit.pdf) | [Lab 1: Set Up Your Workspace](labs/day1-lab1-set-up-your-workspace.md)<br>[Lab 2: Read Your Course](labs/day1-lab2-read-your-course.md)<br>[Practice: Try a Dry Run and Save Your Work](labs/day1-practice-save-your-work.md) | [Prompt 1: Audit my course](#prompt-1)<br>[Prompt 2: Write a practice rename script](#prompt-2) |
-| Day 2 | [Day 2 Slides (PDF)](slides/Day2-Build-and-Automate.pdf) | [Lab 3a: Build Your Fix](labs/day2-lab3a-build-your-fix.md)<br>[Lab 3b: Build a Second Piece](labs/day2-lab3b-build-a-second-piece.md)<br>[Automation Lab: One Change, Many Items](labs/day2-automation-lab.md) | [Prompt 3: Build a fix for my gap](#prompt-3)<br>[Prompt 4: Build a second piece](#prompt-4)<br>[Prompt 5: Shift dates to a new term](#prompt-5)<br>[Prompt 6: Find and replace across every page](#prompt-6)<br>[Prompt 7: Fix accessibility issues](#prompt-7) |
+| Day 2 | [Day 2 Slides (PDF)](slides/Day2-Build-and-Automate.pdf) | [Lab 3a: Clean Up Your Pages](labs/day2-lab3a-clean-up-your-pages.md)<br>[Lab 3b: Close Your Gap](labs/day2-lab3b-close-your-gap.md)<br>[Automation Lab: One Change, Many Items](labs/day2-automation-lab.md) | [Prompt 3a: Review my pages](#prompt-3a)<br>[Prompt 3b: Write the script](#prompt-3b)<br>[Prompt 4: Close my gap](#prompt-4)<br>[Prompt 5: Shift dates to a new term](#prompt-5)<br>[Prompt 6: Find and replace across every page](#prompt-6)<br>[Prompt 7: Fix what my review found](#prompt-7) |
 | Day 3 | [Day 3 Slides (PDF)](slides/Day3-Capstone.pdf) | [Capstone: One Real Fix](labs/day3-capstone.md)<br>[Keeping Your Courses Current](labs/day3-keeping-courses-current.md) | [Prompt 8: Follow the same pattern](#prompt-8)<br>[Prompt 9: Verify my change](#prompt-9) |
 
-When a slide says "Copy Prompt 3 from the guide," click Prompt 3 here, open it, and use the Copy button in the corner of the code block.
+When a slide says "Copy Prompt 3a from the guide," click Prompt 3a here, open it, and use the Copy button in the corner of the code block.
 
 ---
 
@@ -134,13 +134,13 @@ Write a new Python script called rename_page.py that renames one page in my cour
 ---
 
 ## Day 2: Build and Automate
-**Theme:** Close a gap in your course, then let a script do the repetitive work
+**Theme:** Clean up every page together, close your gap, then let a script do the repetitive work
 
 | Hour | Block |
 |---|---|
-| Hour 1 | Writing the prompt: the prompt template, then a live demo from gap to fix |
-| Hour 2 | Lab 3a: build your fix, with a break in the middle |
-| Hour 3 | Lab 3b: build a second piece, then show and tell |
+| Hour 1 | Questions from yesterday and why semantic HTML, then Lab 3a together: the review and the script |
+| Hour 2 | Lab 3a together: dry run, the log, --confirm, and checking your pages, with a break in the middle. Done early? Start Lab 3b |
+| Hour 3 | Lab 3b: close your gap, then show and tell |
 | Lunch | |
 | Hour 4 | When things break, then an automation demo |
 | Hour 5 | Automation lab: dry run one automation on your sandbox |
@@ -150,11 +150,12 @@ Write a new Python script called rename_page.py that renames one page in my cour
 
 Topics covered:
 
-- Turning your Day 1 gap into a request the AI can build from, with your course export attached
-- The revise loop: as many dry runs as you need, then --confirm once
-- New items created unpublished, and the before and after for anything that changes
+- Semantic HTML: real headings, lists, and table headers that screen readers can follow
+- Asking in two steps: review the changes first, then ask for the script
+- Exact before and after changes, applied only when the page still matches
+- The log in run_outputs: what your script did, and what to attach when something breaks
 - The "follow the same pattern" shortcut: attach a script that already works
-- Reading an error and handing it back to the AI
+- Turning your Day 1 gap into a fix, with new items created unpublished
 - Automations that change many items at once, and checking the count in the dry run
 - The security checklist and your capstone plan
 
@@ -164,8 +165,8 @@ Topics covered:
 
 **Labs**
 
-1. [Lab 3a: Build Your Fix](labs/day2-lab3a-build-your-fix.md)
-2. [Lab 3b: Build a Second Piece](labs/day2-lab3b-build-a-second-piece.md)
+1. [Lab 3a: Clean Up Your Pages](labs/day2-lab3a-clean-up-your-pages.md)
+2. [Lab 3b: Close Your Gap](labs/day2-lab3b-close-your-gap.md)
 3. [Automation Lab: One Change, Many Items](labs/day2-automation-lab.md)
 
 **Handouts for this afternoon:** [Security checklist](handouts/security-checklist.md) · [Capstone plan template](handouts/capstone-plan-template.md)
@@ -174,25 +175,57 @@ Topics covered:
 
 <a name="prompt-3"></a>
 
+<a name="prompt-3a"></a>
+
 <details>
-<summary>Prompt 3: Build a fix for my gap (Lab 3a)</summary>
+<summary>Prompt 3a: Review my pages (Lab 3a)</summary>
 
 ```
-I teach [your course] at a community college. I attached my Canvas course
-export and canvas_template.py, which connects to my Canvas course.
-The gap I want to close: [your gap from Day 1].
+Check (keep one line, delete the other):
+every page in my course
+only the pages in my first two modules
 
-Suggest the simplest way to close it, then build it. Match the names and
-style already in my course export.
+I attached my Canvas course export and canvas_template.py, which connects
+to my Canvas course. Go through the HTML of the pages above and list what
+you would change to make it proper semantic HTML:
+- Real headings that start at Heading 2 and never skip a level
+- Real bulleted or numbered lists
+- Real table headers
 
-Then write a Python script called close_gap.py that makes the change in my
-course.
-1. Connect to Canvas the same way canvas_template.py does.
-2. By default, do a dry run: show me everything you would create, and for
-   anything you would change, show me the before and the after. Then stop
-   without changing anything.
-3. Only change Canvas when I add --confirm at the end of the command.
-4. Create anything new unpublished.
+Change the markup only, never the words. List images with no alt text and
+"click here" links separately, but don't fix those.
+
+Give me one short list per page. If both lines at the top are still there,
+use only the first two modules. Don't write any code yet.
+```
+
+</details>
+
+<a name="prompt-3b"></a>
+
+<details>
+<summary>Prompt 3b: Write the script (Lab 3a, same chat)</summary>
+
+```
+Now write a Python script called semantic_html.py that makes exactly the
+changes you listed, and nothing else.
+
+1. Connect to Canvas the same way canvas_template.py does. Print the
+   course name and ID first so I can check it is my sandbox.
+2. Use only canvasapi, python-dotenv, and Python's standard library.
+   Nothing else is installed.
+3. Store each change as an exact before and after piece of HTML for its
+   page. When the script runs, get each page from Canvas and apply a
+   change only if its before piece is there exactly. If the after piece
+   is already there, report it as already done. If neither is there,
+   skip it and report it.
+4. By default, do a dry run: list each page and its changes, end with the
+   total number of changes and pages, then stop.
+5. Only change Canvas when I add --confirm at the end of the command.
+6. Save everything the script prints to run_outputs/semantic_html_log.txt.
+   Start the log with the date, the time, and DRY RUN or LIVE. If the
+   script crashes, write the full error to the log too.
+7. Give me the whole script in one code block, never a shortened version.
 ```
 
 </details>
@@ -200,17 +233,29 @@ course.
 <a name="prompt-4"></a>
 
 <details>
-<summary>Prompt 4: Build a second piece (Lab 3b)</summary>
+<summary>Prompt 4: Close my gap (Lab 3b)</summary>
 
 ```
-I attached my Canvas course export and close_gap.py, a script that
+I attached my Canvas course export and semantic_html.py, a script that
 already works in my course.
-Now I want to: [your second piece].
+The gap I want to close: [your gap from Day 1].
 
-Write a new script called second_piece.py. Follow the same pattern as
-close_gap.py: connect to Canvas the same way, do a dry run by default that
-shows everything new and the before and after for anything that changes,
-only change Canvas when I add --confirm, and create anything new unpublished.
+Suggest the simplest way to close it, then build it. Match the names and
+style already in my course export.
+
+Then write a Python script called close_gap.py that makes the change.
+Follow the same pattern as semantic_html.py:
+1. Connect to Canvas the same way, and print the course name and ID first.
+2. Use only canvasapi, python-dotenv, and Python's standard library.
+3. By default, do a dry run: show me everything you would create, and for
+   anything you would change, the before and the after. Then stop.
+4. Only change Canvas when I add --confirm. Create anything new unpublished.
+5. If something it would create already exists with the same title,
+   report it instead of making a second copy.
+6. Save everything the script prints to run_outputs/close_gap_log.txt.
+   Start the log with the date, the time, and DRY RUN or LIVE, and include
+   the full error if it crashes.
+7. Give me the whole script in one code block, never a shortened version.
 ```
 
 </details>
@@ -228,10 +273,13 @@ Write a script called shift_dates.py that moves every assignment due date
 to the matching week of the new term, using the calendar. Keep the same
 weekday and time of day, and avoid holidays and breaks.
 
-Follow the same pattern as close_gap.py: dry run by default, and only change
-Canvas when I add --confirm. In the dry run, list every assignment with its
-due date before and after, list anything you could not place for me to
-review, then end with the total number that would change.
+Follow the same pattern as close_gap.py: print the course name and ID
+first, use only what is already installed, dry run by default, and only
+change Canvas when I add --confirm. In the dry run, list every assignment
+with its due date before and after, list anything you could not place for
+me to review, then end with the total number that would change.
+Save everything it prints to run_outputs/shift_dates_log.txt, and give me
+the whole script in one code block.
 ```
 
 </details>
@@ -247,10 +295,13 @@ works in my course.
 Write a script called find_replace.py that replaces "[old text]" with
 "[new text]" on every page in my course.
 
-Follow the same pattern as close_gap.py: dry run by default, and only change
-Canvas when I add --confirm. In the dry run, list every page that would
-change and show the sentence before and after, then end with the total
-number of pages that would change.
+Follow the same pattern as close_gap.py: print the course name and ID
+first, use only what is already installed, dry run by default, and only
+change Canvas when I add --confirm. In the dry run, list every page that
+would change and show the sentence before and after, then end with the
+total number of pages that would change.
+Save everything it prints to run_outputs/find_replace_log.txt, and give me
+the whole script in one code block.
 ```
 
 </details>
@@ -258,19 +309,24 @@ number of pages that would change.
 <a name="prompt-7"></a>
 
 <details>
-<summary>Prompt 7: Fix accessibility issues (Automation lab)</summary>
+<summary>Prompt 7: Fix what my review found (Automation lab)</summary>
 
 ```
 I attached my Canvas course export and close_gap.py, a script that already
-works in my course. Here are the issues from my accessibility report:
-[paste the issues].
+works in my course. This morning's review listed images with no alt text
+and "click here" links. Here they are, plus anything else from my
+accessibility report: [paste the list].
 
-Write a script called fix_accessibility.py that fixes these issues on the
-pages listed. Do not change any wording beyond what each fix needs.
+Write a script called fix_accessibility.py that fixes them. Suggest alt
+text from each image's file name and the words around it, and rewrite each
+"click here" link so it says where it goes. Change nothing else.
 
-Follow the same pattern as close_gap.py: dry run by default, and only change
-Canvas when I add --confirm. In the dry run, list every page and the exact
-change you would make, then end with the total number of changes.
+Follow the same pattern as close_gap.py: print the course name and ID
+first, use only what is already installed, dry run by default, and only
+change Canvas when I add --confirm. In the dry run, list every page with
+each before and after, then end with the total number of changes.
+Save everything it prints to run_outputs/fix_accessibility_log.txt, and
+give me the whole script in one code block.
 ```
 
 </details>
