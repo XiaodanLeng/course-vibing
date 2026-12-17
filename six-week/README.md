@@ -7,6 +7,7 @@ This folder adapts *Course Vibing* by Jonnathan Resendiz, Grand Rapids Community
 | `pages/week1/NN_name.html` | Week 1 Canvas pages. The page title is the HTML comment on line 1 |
 | `pages/week1/images/` | Diagrams used by the pages (the inventory diagram says "Week 3") |
 | `scripts/create_week1_pages.py` | Creates the pages and the Week 1 module. Dry run by default; `--confirm` to apply. Everything is created unpublished, and existing titles are never duplicated. Logs to `run_outputs/` |
+| `scripts/canvas_course_json_exporter.py` | Read-only course export (from canvas-api-template), with announcements added and `--modules` for a smaller export. It prints what it does and doesn't export about students |
 | `scripts/check_accessibility.py` | Read-only WCAG 2.1 AA markup check for page HTML |
 | `docs/course-vibing-mapping.md` | Original materials mapped to the six weeks: reuse, adapt, missing |
 | `docs/fixes_report.md` | Accessibility and path fixes in the repository, the course cartridge and the slides |
@@ -16,6 +17,8 @@ This folder adapts *Course Vibing* by Jonnathan Resendiz, Grand Rapids Community
 Run from the folder that holds `scripts/` and `pages/`:
 
 ```
+python scripts/canvas_course_json_exporter.py               # whole course
+python scripts/canvas_course_json_exporter.py --modules 1,2   # first two modules only
 python scripts/check_accessibility.py pages/week1/*.html
 python scripts/create_week1_pages.py            # dry run
 python scripts/create_week1_pages.py --confirm  # apply
