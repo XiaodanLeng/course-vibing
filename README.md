@@ -10,9 +10,9 @@ Instructor: Jonnathan Resendiz, Grand Rapids Community College
 
 | Day | Slides | Labs | Prompts |
 |---|---|---|---|
-| Day 1 | [Day 1 Slides (PDF)](slides/Day1-Connect-and-Audit.pdf) | [Lab 1: Set Up Your Workspace](labs/day1-lab1-set-up-your-workspace.md)<br>[Lab 2: Read Your Course](labs/day1-lab2-read-your-course.md)<br>[Practice: Try a Dry Run and Save Your Work](labs/day1-practice-save-your-work.md) | [Prompt 1: Audit my course](#prompt-1)<br>[Prompt 2: Write a practice rename script](#prompt-2) |
-| Day 2 | [Day 2 Slides (PDF)](slides/Day2-Build-and-Automate.pdf) | [Lab 3a: Clean Up Your Pages](labs/day2-lab3a-clean-up-your-pages.md)<br>[Lab 3b: Close Your Gap](labs/day2-lab3b-close-your-gap.md)<br>[Automation Lab: One Change, Many Items](labs/day2-automation-lab.md) | [Prompt 3a: Review my pages](#prompt-3a)<br>[Prompt 3b: Write the script](#prompt-3b)<br>[Prompt 4: Close my gap](#prompt-4)<br>[Prompt 5: Shift dates to a new term](#prompt-5)<br>[Prompt 6: Find and replace across every page](#prompt-6)<br>[Prompt 7: Fix what my review found](#prompt-7) |
-| Day 3 | [Day 3 Slides (PDF)](slides/Day3-Capstone.pdf) | [Capstone: One Real Fix](labs/day3-capstone.md)<br>[Keeping Your Courses Current](labs/day3-keeping-courses-current.md) | [Prompt 8: Follow the same pattern](#prompt-8)<br>[Prompt 9: Verify my change](#prompt-9) |
+| Day 1 | [Day 1 Slides (PDF)](slides/Day1-Connect-and-Audit.pdf)<br>[Day 1 Slides (PowerPoint)](slides/Day1-Connect-and-Audit.pptx) | [Lab 1: Set Up Your Workspace](labs/day1-lab1-set-up-your-workspace.md)<br>[Lab 2: Read Your Course](labs/day1-lab2-read-your-course.md)<br>[Practice: Try a Dry Run and Save Your Work](labs/day1-practice-save-your-work.md) | [Prompt 1: Audit my course](#prompt-1)<br>[Prompt 2: Write a practice rename script](#prompt-2) |
+| Day 2 | [Day 2 Slides (PDF)](slides/Day2-Build-and-Automate.pdf)<br>[Day 2 Slides (PowerPoint)](slides/Day2-Build-and-Automate.pptx) | [Lab 3a: Clean Up Your Pages](labs/day2-lab3a-clean-up-your-pages.md)<br>[Lab 3b: Close Your Gap](labs/day2-lab3b-close-your-gap.md)<br>[Automation Lab: One Change, Many Items](labs/day2-automation-lab.md) | [Prompt 3a: Review my pages](#prompt-3a)<br>[Prompt 3b: Write the script](#prompt-3b)<br>[Prompt 4: Close my gap](#prompt-4)<br>[Prompt 5: Shift dates to a new term](#prompt-5)<br>[Prompt 6: Find and replace across every page](#prompt-6)<br>[Prompt 7: Fix what my review found](#prompt-7) |
+| Day 3 | [Day 3 Slides (PDF)](slides/Day3-Capstone.pdf)<br>[Day 3 Slides (PowerPoint)](slides/Day3-Capstone.pptx) | [Capstone: One Real Fix](labs/day3-capstone.md)<br>[Keeping Your Courses Current](labs/day3-keeping-courses-current.md) | [Prompt 8: Follow the same pattern](#prompt-8)<br>[Prompt 9: Verify my change](#prompt-9) |
 
 When a slide says "Copy Prompt 3a from the guide," click Prompt 3a here, open it, and use the Copy button in the corner of the code block.
 
@@ -92,6 +92,8 @@ Topics covered:
 
 [Day 1 Slides (PDF)](slides/Day1-Connect-and-Audit.pdf)
 
+[Day 1 Slides (PowerPoint)](slides/Day1-Connect-and-Audit.pptx)
+
 **Labs**
 
 1. [Lab 1: Set Up Your Workspace](labs/day1-lab1-set-up-your-workspace.md)
@@ -162,6 +164,8 @@ Topics covered:
 **Slides**
 
 [Day 2 Slides (PDF)](slides/Day2-Build-and-Automate.pdf)
+
+[Day 2 Slides (PowerPoint)](slides/Day2-Build-and-Automate.pptx)
 
 **Labs**
 
@@ -361,6 +365,8 @@ Topics covered:
 
 [Day 3 Slides (PDF)](slides/Day3-Capstone.pdf)
 
+[Day 3 Slides (PowerPoint)](slides/Day3-Capstone.pptx)
+
 **Labs**
 
 1. [Capstone: One Real Fix](labs/day3-capstone.md)
@@ -406,5 +412,11 @@ I did not plan for.
 You use two repos this week. This one, course-vibing, holds the lessons, labs, and handouts you read. In Lab 1 you copy canvas-api-template to make your own repo, and that is where your scripts and course exports live.
 - **Canvas REST API documentation:** [canvas.instructure.com/doc/api](https://canvas.instructure.com/doc/api/)
 - **canvasapi Python library:** [canvasapi.readthedocs.io](https://canvasapi.readthedocs.io/)
+
+---
+
+# License
+
+The course materials in this repository are shared under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). You are free to use and adapt them in your own courses. Please credit Jonnathan Resendiz, Grand Rapids Community College.
 
 This material is based upon work supported by the U.S. National Science Foundation under Grant No. 2500623.
